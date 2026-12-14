@@ -21,3 +21,5 @@ instance/
 
 # Local logs
 *.log
+
+UserAgentSpoofer.egg-info/*
